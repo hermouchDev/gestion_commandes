@@ -22,7 +22,7 @@ Application Laravel de gestion de commandes développée dans le cadre du module
 ### Statistiques
 ![Statistiques](public/screenshots/screenshot4.png)
 
-### Ajouter des Produits
+### Le profile d'utilisateur
 ![Ajouter des Produits](public/screenshots/screenshot5.png)
 
 ---
